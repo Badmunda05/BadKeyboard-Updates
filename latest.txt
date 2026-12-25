@@ -1,4 +1,4 @@
 package=com.badkeyboard.app
-versionCode=7
+versionCode=9
 versionName=1.0.1
-page=
+page=https://github.com/Badmunda05/BadKeyboard-Updates/releases
